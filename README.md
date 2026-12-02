@@ -53,5 +53,5 @@ If continued toward fabrication, the remaining PCB tasks for the board would inc
 ```text
 ├── 120W Flyback/             # 120W LTspice schematic and simulation 
 ├── 15W Flyback/              # 15W LTspice schematic and simulation 
-├── Flyback PCB/              # 2D layout and 3D view of flyback PCB board
+├── Flyback PCB/              # PCB file of flyback board
 └── README.md
