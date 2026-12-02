@@ -11,7 +11,7 @@ This repository covers my power electronics design and simulation work carried o
 ---
 
 ## Development Workflow
-Following my internship log, the work progressed through these stages:
+The work progressed through these stages:
 
 1. **Theoretical Research & Topology Study:** Studied isolated flyback converter operating principles, transformer coupling, RCD snubber behavior, and output filtering.
 2. **15W Flyback Circuit Design & Simulation (LTspice):** Built a 15W open-loop flyback circuit (`230V` AC peak input, `50Hz`, `Lp = 1mH`, `Ls = 46uH`, `15Ω` load) and tuned switching parameters (`100kHz` PWM) until reaching a steady output of ~15V, ~1A, and ~15W.
