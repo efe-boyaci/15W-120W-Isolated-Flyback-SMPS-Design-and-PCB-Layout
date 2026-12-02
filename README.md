@@ -25,24 +25,24 @@ Following my internship log, the work progressed through these stages:
 ### 1. 15W Flyback Converter (LTspice)
 | LTspice Schematic (`15W`) | Output Waveforms (`~15V`, `~1A`, `~15W`) |
 | :---: | :---: |
-| ![15W Schematic](docs/15w_flayback_spice_gorsel.png) | ![15W Simulation](docs/15w_simulation.png) |
+| ![15W Schematic](https://github.com/efe-boyaci/15W-120W-Isolated-Flyback-SMPS-Design-and-PCB-Layout/blob/25d6c39865ae45304480b350332cf5e5ca90c898/15W%20Flyback/15w%20flayback%20spice%20g%C3%B6rsel.png) | ![15W Simulation](https://github.com/efe-boyaci/15W-120W-Isolated-Flyback-SMPS-Design-and-PCB-Layout/blob/25d6c39865ae45304480b350332cf5e5ca90c898/15W%20Flyback/15w%20simulation.png) |
 
 ### 2. 120W Flyback Converter (LTspice)
 | LTspice Schematic (`120W`) | Output Waveforms (`~20.4V`, `~6.18A`, `~126W`) |
 | :---: | :---: |
-| ![120W Schematic](docs/120w_spice.png) | ![120W Simulation](docs/120w_flyback_simule.png) |
+| ![120W Schematic](https://github.com/efe-boyaci/15W-120W-Isolated-Flyback-SMPS-Design-and-PCB-Layout/blob/25d6c39865ae45304480b350332cf5e5ca90c898/120W%20Flyback/120w%20spice.png) | ![120W Simulation](https://github.com/efe-boyaci/15W-120W-Isolated-Flyback-SMPS-Design-and-PCB-Layout/blob/25d6c39865ae45304480b350332cf5e5ca90c898/120W%20Flyback/120w%20flyback%20sim%C3%BCle.png) |
 
 ### 3. 15W Flyback PCB Layout Draft (Altium Designer)
 *Component placement and 3D model check completed; trace routing (`ratsnest`) and copper pour remain unrouted.*
 
 | 2D Component Placement (Unrouted / Ratsnest) | 3D Component Placement View |
 | :---: | :---: |
-| ![2D Layout](docs/flyback_2d_layout.png) | ![3D View](docs/flyback_3d_view.png) |
+| ![2D Layout](https://github.com/efe-boyaci/15W-120W-Isolated-Flyback-SMPS-Design-and-PCB-Layout/blob/25d6c39865ae45304480b350332cf5e5ca90c898/Flyback%20PCB/flyback%202d%20layout.png) | ![3D View](https://github.com/efe-boyaci/15W-120W-Isolated-Flyback-SMPS-Design-and-PCB-Layout/blob/25d6c39865ae45304480b350332cf5e5ca90c898/Flyback%20PCB/flyback%203d%20view.png) |
 
 ---
 
 ## Pending Steps for PCB Completion
-If continued toward fabrication, the remaining PCB tasks for the 15W board would include:
+If continued toward fabrication, the remaining PCB tasks for the board would include:
 * **Trace Routing:** Connecting all unrouted nets (*ratsnest*) with appropriate track widths for primary high-voltage and secondary high-current paths.
 * **Isolation & Creepage:** Ensuring proper spacing between the primary AC/rectified side and the isolated secondary side.
 * **Silkscreen Cleanup & DRC:** Organizing overlapping component designators, adding copper pours/vias, and running Design Rule Checks (DRC) before Gerber export.
@@ -51,7 +51,7 @@ If continued toward fabrication, the remaining PCB tasks for the 15W board would
 
 ## Repository Structure
 ```text
-├── ltspice/             # 15W and 120W LTspice schematic (.asc) files
-├── altium/              # 15W Flyback Altium schematic and unrouted PCB files
-├── docs/                # Schematic, waveform, 2D layout, and 3D render images
+├── 120W Flyback/             # 120W LTspice schematic and simulation 
+├── 15W Flyback/              # 15W LTspice schematic and simulation 
+├── Flyback PCB/              # 2D layout and 3D view of flyback PCB board
 └── README.md
