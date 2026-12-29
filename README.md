@@ -45,6 +45,10 @@ The work progressed through these stages:
 
 ## Attribution & References
 This PCB design was recreated and adapted in KiCad based on the reference design from ([ORIGINAL_REPO_URL](https://github.com/alpelectronix/Alp-Yesilyurt/tree/main/15W%20Flyback%20Converter%20Notlar)).
+### Changes & Contributions
+- Recreated schematic and PCB layout in KiCad
+- Updated design rules, copper zones, and mounting hole connections
+- Verified clearances, DRC, and 3D model alignment
 Original project license: [MIT / Apache-2.0] (see `LICENSE` file).
 
 ## Repository Structure
