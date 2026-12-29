@@ -43,6 +43,9 @@ The work progressed through these stages:
 | :---: | :---: |
 | ![2D Layout](https://github.com/efe-boyaci/15W-120W-Isolated-Flyback-SMPS-Design-and-PCB-Layout/blob/d5e0fa6120f1f18383143c7738132e867a9b139a/Flyback%20PCB/kicad%20layout.png) | ![3D View](https://github.com/efe-boyaci/15W-120W-Isolated-Flyback-SMPS-Design-and-PCB-Layout/blob/d5e0fa6120f1f18383143c7738132e867a9b139a/Flyback%20PCB/kicad%203d%20view.png) |
 
+## Attribution & References
+This PCB design was recreated and adapted in KiCad based on the reference design from ([ORIGINAL_REPO_URL](https://github.com/alpelectronix/Alp-Yesilyurt/tree/main/15W%20Flyback%20Converter%20Notlar)).
+Original project license: [MIT / Apache-2.0] (see `LICENSE` file).
 
 ## Repository Structure
 ```text
