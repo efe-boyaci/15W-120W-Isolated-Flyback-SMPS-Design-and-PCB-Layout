@@ -35,7 +35,10 @@ The work progressed through these stages:
 ### 3. 15W Flyback PCB Layout Draft (Altium Designer & KiCad)
 *Component placement and 3D model check completed; trace routing and copper pour completed in KiCad.*
 
-| 2D Component Placement (Unrouted / Ratsnest) | 3D Component Placement View |
+| 2D Layout Altium (Unrouted / Ratsnest) | 3D View Altium |
+| :---: | :---: |
+| ![2D Layout](https://github.com/efe-boyaci/15W-120W-Isolated-Flyback-SMPS-Design-and-PCB-Layout/blob/25d6c39865ae45304480b350332cf5e5ca90c898/Flyback%20PCB/flyback%202d%20layout.png) | ![3D View](https://github.com/efe-boyaci/15W-120W-Isolated-Flyback-SMPS-Design-and-PCB-Layout/blob/25d6c39865ae45304480b350332cf5e5ca90c898/Flyback%20PCB/flyback%203d%20view.png) |
+| 2D Layout KiCad | 3D View KiCad |
 | :---: | :---: |
 | ![2D Layout](https://github.com/efe-boyaci/15W-120W-Isolated-Flyback-SMPS-Design-and-PCB-Layout/blob/25d6c39865ae45304480b350332cf5e5ca90c898/Flyback%20PCB/flyback%202d%20layout.png) | ![3D View](https://github.com/efe-boyaci/15W-120W-Isolated-Flyback-SMPS-Design-and-PCB-Layout/blob/25d6c39865ae45304480b350332cf5e5ca90c898/Flyback%20PCB/flyback%203d%20view.png) |
 
